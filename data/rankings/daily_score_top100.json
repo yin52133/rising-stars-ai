@@ -4,8 +4,8 @@
   "window": 1,
   "board_type": "score",
   "board_label": "综合分",
-  "end_day": "2026-12-10",
-  "generated_at": "2026-12-11T16:34:21+00:00",
+  "end_day": "2026-12-12",
+  "generated_at": "2026-12-12T15:40:47+00:00",
   "pool": {
     "repos": 1000,
     "regular": 800,
@@ -18,826 +18,310 @@
   "items": [
     {
       "rank": 1,
-      "repo_id": 1491559010,
-      "full_name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 4228,
-      "created_at": "2026-12-10T16:25:28Z",
-      "pool": "newcomer",
+      "repo_id": 1142983825,
+      "full_name": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 240489,
+      "created_at": "2026-01-27T03:53:13Z",
+      "pool": "regular",
       "domains": [
         "编程"
       ],
-      "forms": [
-        "工具",
-        "模型"
-      ],
+      "forms": [],
       "kinds": [
-        "model"
+        "tool"
       ],
-      "added": 2544,
-      "added_previous": 0,
-      "velocity": 2544.0,
-      "acceleration": 2544.0,
-      "p_added": 100.0,
-      "p_accel": 100.0,
-      "score": 100.0,
+      "added": 285,
+      "added_previous": 260,
+      "velocity": 285.0,
+      "acceleration": 25.0,
+      "p_added": 98.97,
+      "p_accel": 99.9,
+      "score": 99.43,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 2,
-      "repo_id": 1489850156,
-      "full_name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "stars": 2523,
-      "created_at": "2026-12-09T12:17:22Z",
+      "repo_id": 1329291338,
+      "full_name": "Ephemeral-AI-Lab/layerfs",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "description": "Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, commit what changed as deduplicated checkpoints, then branch, rewind or merge. Try it with LayerFS × DSH.",
+      "stars": 3031,
+      "created_at": "2026-08-10T00:26:10Z",
       "pool": "newcomer",
       "domains": [
-        "Agent",
-        "创作",
-        "编程"
+        "Agent"
       ],
       "forms": [
         "Agent",
-        "工具"
+        "Harness",
+        "模型"
       ],
       "kinds": [
-        "tool"
+        "model"
       ],
-      "added": 1264,
-      "added_previous": 863,
-      "velocity": 1264.0,
-      "acceleration": 401.0,
-      "p_added": 99.8,
-      "p_accel": 99.9,
-      "score": 99.85,
+      "added": 47,
+      "added_previous": 3,
+      "velocity": 47.0,
+      "acceleration": 44.0,
+      "p_added": 91.61,
+      "p_accel": 100.0,
+      "score": 95.8,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 3,
-      "repo_id": 1206390571,
-      "full_name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 125995,
-      "created_at": "2026-04-09T21:40:26Z",
+      "repo_id": 1319154759,
+      "full_name": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "stars": 13246,
+      "created_at": "2026-08-01T09:29:38Z",
       "pool": "regular",
       "domains": [
-        "创作",
-        "办公"
+        "基础设施",
+        "编程"
       ],
-      "forms": [],
+      "forms": [
+        "Agent",
+        "基础设施"
+      ],
       "kinds": [
         "tool"
       ],
-      "added": 476,
-      "added_previous": 136,
-      "velocity": 476.0,
-      "acceleration": 340.0,
-      "p_added": 99.39,
-      "p_accel": 99.8,
-      "score": 99.6,
+      "added": 42,
+      "added_previous": 40,
+      "velocity": 42.0,
+      "acceleration": 2.0,
+      "p_added": 90.63,
+      "p_accel": 98.04,
+      "score": 94.34,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 4,
-      "repo_id": 1477035918,
-      "full_name": "sfumato-ai/tela",
-      "url": "https://github.com/sfumato-ai/tela",
-      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-      "stars": 1778,
-      "created_at": "2026-11-29T20:33:26Z",
+      "repo_id": 1336933337,
+      "full_name": "yetone/cumora",
+      "url": "https://github.com/yetone/cumora",
+      "description": "Where agent teams gather. Cross-platform team chat where AI agents are first-class teammates — with cloud or bring-your-own (Claude Code / Codex) brains.",
+      "stars": 4319,
+      "created_at": "2026-08-17T09:13:52Z",
       "pool": "newcomer",
       "domains": [
-        "基础设施"
+        "Agent",
+        "编程"
       ],
       "forms": [
-        "基础设施"
+        "Agent"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 117,
-      "added_previous": 61,
-      "velocity": 117.0,
-      "acceleration": 56.0,
-      "p_added": 96.11,
-      "p_accel": 99.49,
-      "score": 97.8,
+      "added": 27,
+      "added_previous": 11,
+      "velocity": 27.0,
+      "acceleration": 16.0,
+      "p_added": 87.13,
+      "p_accel": 99.74,
+      "score": 93.43,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 5,
-      "repo_id": 1332781509,
-      "full_name": "elie222/rakazo",
-      "url": "https://github.com/elie222/rakazo",
-      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-      "stars": 11659,
-      "created_at": "2026-08-13T06:28:56Z",
-      "pool": "regular",
+      "repo_id": 1289743790,
+      "full_name": "simonlin1212/Vibe-Research",
+      "url": "https://github.com/simonlin1212/Vibe-Research",
+      "description": "Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks.",
+      "stars": 4263,
+      "created_at": "2026-07-05T06:30:55Z",
+      "pool": "newcomer",
       "domains": [
-        "Agent"
+        "Agent",
+        "研究",
+        "编程"
       ],
       "forms": [
-        "Harness",
-        "模型"
+        "Agent"
       ],
       "kinds": [
-        "model"
+        "tool"
       ],
-      "added": 99,
-      "added_previous": 34,
-      "velocity": 99.0,
-      "acceleration": 65.0,
-      "p_added": 95.25,
-      "p_accel": 99.6,
-      "score": 97.42,
+      "added": 21,
+      "added_previous": 15,
+      "velocity": 21.0,
+      "acceleration": 6.0,
+      "p_added": 83.01,
+      "p_accel": 99.59,
+      "score": 91.3,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 6,
-      "repo_id": 1427126014,
-      "full_name": "Jakeschincariol/day-trader-skill",
-      "url": "https://github.com/Jakeschincariol/day-trader-skill",
-      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-      "stars": 11767,
-      "created_at": "2026-10-20T14:17:54Z",
-      "pool": "regular",
-      "domains": [],
+      "repo_id": 1306768200,
+      "full_name": "NVIDIA-NeMo/labs-OO-Agents",
+      "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents",
+      "description": "NVIDIA Object Oriented Agents: the Pythonic way to build AI Agents.",
+      "stars": 2409,
+      "created_at": "2026-07-20T15:48:25Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent"
+      ],
       "forms": [],
       "kinds": [
         "tool"
       ],
-      "added": 95,
-      "added_previous": 24,
-      "velocity": 95.0,
-      "acceleration": 71.0,
-      "p_added": 95.1,
-      "p_accel": 99.7,
-      "score": 97.4,
+      "added": 17,
+      "added_previous": 1,
+      "velocity": 17.0,
+      "acceleration": 16.0,
+      "p_added": 80.84,
+      "p_accel": 99.74,
+      "score": 90.29,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 7,
-      "repo_id": 430744346,
-      "full_name": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "stars": 6717,
-      "created_at": "2021-11-22T14:40:26Z",
+      "repo_id": 1197569406,
+      "full_name": "NanmiCoder/cc-haha",
+      "url": "https://github.com/NanmiCoder/cc-haha",
+      "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
+      "stars": 15815,
+      "created_at": "2026-03-31T17:30:14Z",
       "pool": "regular",
       "domains": [
-        "建模"
+        "Agent",
+        "编程"
       ],
       "forms": [
-        "Agent"
+        "Agent",
+        "工具",
+        "模型"
       ],
       "kinds": [
-        "tool"
+        "model"
       ],
-      "added": 103,
-      "added_previous": 80,
-      "velocity": 103.0,
-      "acceleration": 23.0,
-      "p_added": 95.45,
-      "p_accel": 98.79,
-      "score": 97.12,
+      "added": 11,
+      "added_previous": 6,
+      "velocity": 11.0,
+      "acceleration": 5.0,
+      "p_added": 75.08,
+      "p_accel": 99.43,
+      "score": 87.26,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 8,
-      "repo_id": 1261204838,
-      "full_name": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "stars": 11760,
-      "created_at": "2026-06-06T11:29:45Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Harness",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 56,
-      "added_previous": 20,
-      "velocity": 56.0,
-      "acceleration": 36.0,
-      "p_added": 91.26,
-      "p_accel": 99.29,
-      "score": 95.28,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 9,
-      "repo_id": 1310791404,
-      "full_name": "BytePioneer-AI/codex-host",
-      "url": "https://github.com/BytePioneer-AI/codex-host",
-      "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
-      "stars": 4026,
-      "created_at": "2026-07-24T08:06:43Z",
+      "repo_id": 1291896819,
+      "full_name": "poco-ai/Agentero",
+      "url": "https://github.com/poco-ai/Agentero",
+      "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "stars": 3198,
+      "created_at": "2026-07-07T06:55:12Z",
       "pool": "newcomer",
       "domains": [
         "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 55,
-      "added_previous": 15,
-      "velocity": 55.0,
-      "acceleration": 40.0,
-      "p_added": 91.06,
-      "p_accel": 99.39,
-      "score": 95.23,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 10,
-      "repo_id": 1358644975,
-      "full_name": "notinferred/keypaste",
-      "url": "https://github.com/notinferred/keypaste",
-      "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
-      "stars": 1856,
-      "created_at": "2026-09-05T23:53:10Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "基础设施",
-        "工具",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 58,
-      "added_previous": 52,
-      "velocity": 58.0,
-      "acceleration": 6.0,
-      "p_added": 91.46,
-      "p_accel": 98.18,
-      "score": 94.82,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 11,
-      "repo_id": 1424671157,
-      "full_name": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "stars": 6267,
-      "created_at": "2026-10-18T18:08:48Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "创作",
-        "基础设施",
-        "建模",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 51,
-      "added_previous": 34,
-      "velocity": 51.0,
-      "acceleration": 17.0,
-      "p_added": 90.25,
-      "p_accel": 98.59,
-      "score": 94.42,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 12,
-      "repo_id": 1410855623,
-      "full_name": "Nimbleway/webrouter",
-      "url": "https://github.com/Nimbleway/webrouter",
-      "description": "WebRouter is an open source standard that connects your agent to the web",
-      "stars": 1924,
-      "created_at": "2026-10-08T19:24:10Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 46,
-      "added_previous": 19,
-      "velocity": 46.0,
-      "acceleration": 27.0,
-      "p_added": 88.94,
-      "p_accel": 99.04,
-      "score": 93.99,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 13,
-      "repo_id": 798201435,
-      "full_name": "unclecode/crawl4ai",
-      "url": "https://github.com/unclecode/crawl4ai",
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-      "stars": 88859,
-      "created_at": "2024-05-09T09:48:50Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 69,
-      "added_previous": 68,
-      "velocity": 69.0,
-      "acceleration": 1.0,
-      "p_added": 92.93,
-      "p_accel": 94.95,
-      "score": 93.94,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 14,
-      "repo_id": 1441494479,
-      "full_name": "Minglink/dsh-jailbreak-workflow",
-      "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-      "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-      "stars": 2682,
-      "created_at": "2026-11-01T04:50:41Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
+        "办公",
         "研究"
       ],
       "forms": [
         "Agent",
-        "Harness",
-        "基础设施",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 47,
-      "added_previous": 32,
-      "velocity": 47.0,
-      "acceleration": 15.0,
-      "p_added": 89.24,
-      "p_accel": 98.48,
-      "score": 93.86,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 15,
-      "repo_id": 1353897250,
-      "full_name": "everyinfra/everyinfra-agent-plugins",
-      "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 816 data APIs across 114 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
-      "stars": 1572,
-      "created_at": "2026-09-01T18:23:38Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施",
-        "工具",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 41,
-      "added_previous": 14,
-      "velocity": 41.0,
-      "acceleration": 27.0,
-      "p_added": 88.03,
-      "p_accel": 99.04,
-      "score": 93.54,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 16,
-      "repo_id": 1305383508,
-      "full_name": "Prism-Shadow/penguin-harness",
-      "url": "https://github.com/Prism-Shadow/penguin-harness",
-      "description": "🐧 Self-Evolving Harness OS for RSI",
-      "stars": 3759,
-      "created_at": "2026-07-19T03:15:21Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 40,
-      "added_previous": 9,
-      "velocity": 40.0,
-      "acceleration": 31.0,
-      "p_added": 87.73,
-      "p_accel": 99.19,
-      "score": 93.46,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 17,
-      "repo_id": 1347394075,
-      "full_name": "whitecircle/halo",
-      "url": "https://github.com/whitecircle/halo",
-      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
-      "stars": 2684,
-      "created_at": "2026-08-26T13:49:24Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "基础设施"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 41,
-      "added_previous": 22,
-      "velocity": 41.0,
-      "acceleration": 19.0,
-      "p_added": 88.03,
-      "p_accel": 98.69,
-      "score": 93.36,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 18,
-      "repo_id": 1288067014,
-      "full_name": "3441293738/creatorhub",
-      "url": "https://github.com/3441293738/creatorhub",
-      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
-      "stars": 4947,
-      "created_at": "2026-07-03T08:43:10Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 36,
-      "added_previous": 34,
-      "velocity": 36.0,
-      "acceleration": 2.0,
-      "p_added": 86.72,
-      "p_accel": 96.67,
-      "score": 91.69,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 19,
-      "repo_id": 1296688895,
-      "full_name": "Helldez/BigMoeOnEdge",
-      "url": "https://github.com/Helldez/BigMoeOnEdge",
-      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
-      "stars": 1539,
-      "created_at": "2026-07-10T16:19:44Z",
-      "pool": "newcomer",
-      "domains": [
-        "基础设施"
-      ],
-      "forms": [
-        "基础设施",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 28,
-      "added_previous": 2,
-      "velocity": 28.0,
-      "acceleration": 26.0,
-      "p_added": 83.99,
-      "p_accel": 98.89,
-      "score": 91.44,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 20,
-      "repo_id": 1195828337,
-      "full_name": "titanwings/distilly",
-      "url": "https://github.com/titanwings/distilly",
-      "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-      "stars": 27113,
-      "created_at": "2026-03-30T05:22:23Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 16,
-      "added_previous": 11,
-      "velocity": 16.0,
-      "acceleration": 5.0,
-      "p_added": 76.31,
-      "p_accel": 97.93,
-      "score": 87.12,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 21,
-      "repo_id": 722844356,
-      "full_name": "Open-LLM-VTuber/Open-LLM-VTuber",
-      "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
-      "description": "Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms",
-      "stars": 15249,
-      "created_at": "2023-11-24T04:55:43Z",
-      "pool": "regular",
-      "domains": [
-        "创作"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 14,
-      "added_previous": 12,
-      "velocity": 14.0,
-      "acceleration": 2.0,
-      "p_added": 74.09,
-      "p_accel": 96.67,
-      "score": 85.38,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 22,
-      "repo_id": 905697354,
-      "full_name": "QuentinFuxa/WhisperLiveKit",
-      "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
-      "description": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
-      "stars": 11440,
-      "created_at": "2024-12-19T10:49:09Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 14,
-      "added_previous": 13,
-      "velocity": 14.0,
-      "acceleration": 1.0,
-      "p_added": 74.09,
-      "p_accel": 94.95,
-      "score": 84.52,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 23,
-      "repo_id": 1401219750,
-      "full_name": "openqodex/openqodex",
-      "url": "https://github.com/openqodex/openqodex",
-      "description": "Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews pull requests in your own CI with the GitHub Action. Self-hostable, no server of its own. Apache 2.0.",
-      "stars": 1621,
-      "created_at": "2026-10-02T06:19:06Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
         "工具"
       ],
       "kinds": [
         "tool"
       ],
       "added": 10,
-      "added_previous": 3,
+      "added_previous": 9,
       "velocity": 10.0,
-      "acceleration": 7.0,
-      "p_added": 67.42,
-      "p_accel": 98.38,
-      "score": 82.9,
+      "acceleration": 1.0,
+      "p_added": 73.48,
+      "p_accel": 95.26,
+      "score": 84.37,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 24,
-      "repo_id": 633933122,
-      "full_name": "datawhalechina/llm-cookbook",
-      "url": "https://github.com/datawhalechina/llm-cookbook",
-      "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
-      "stars": 24999,
-      "created_at": "2023-04-28T16:03:37Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 8,
-      "added_previous": 2,
-      "velocity": 8.0,
-      "acceleration": 6.0,
-      "p_added": 61.57,
-      "p_accel": 98.18,
-      "score": 79.87,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 25,
-      "repo_id": 1135791677,
-      "full_name": "lsdefine/GenericAgent",
-      "url": "https://github.com/lsdefine/GenericAgent",
-      "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
-      "stars": 14557,
-      "created_at": "2026-01-16T15:45:24Z",
+      "rank": 9,
+      "repo_id": 106087444,
+      "full_name": "electerm/electerm",
+      "url": "https://github.com/electerm/electerm",
+      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "stars": 15845,
+      "created_at": "2017-10-07T09:54:11Z",
       "pool": "regular",
       "domains": [
         "Agent"
       ],
       "forms": [
-        "Agent",
         "工具"
       ],
       "kinds": [
         "tool"
       ],
       "added": 8,
-      "added_previous": 2,
+      "added_previous": 5,
       "velocity": 8.0,
-      "acceleration": 6.0,
-      "p_added": 61.57,
-      "p_accel": 98.18,
-      "score": 79.87,
+      "acceleration": 3.0,
+      "p_added": 69.0,
+      "p_accel": 98.87,
+      "score": 83.93,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 26,
-      "repo_id": 699432836,
-      "full_name": "jianchang512/pyvideotrans",
-      "url": "https://github.com/jianchang512/pyvideotrans",
-      "description": "Translate the video from one language to another and embed dubbing & subtitles.",
-      "stars": 20041,
-      "created_at": "2023-10-02T16:13:19Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 8,
-      "added_previous": 3,
-      "velocity": 8.0,
-      "acceleration": 5.0,
-      "p_added": 61.57,
-      "p_accel": 97.93,
-      "score": 79.75,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 27,
-      "repo_id": 828119367,
-      "full_name": "yamadashy/repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
-      "stars": 29824,
-      "created_at": "2024-07-13T07:11:32Z",
-      "pool": "regular",
+      "rank": 10,
+      "repo_id": 1336998801,
+      "full_name": "shanliuling/dsh-image-gen",
+      "url": "https://github.com/shanliuling/dsh-image-gen",
+      "description": " 可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit & compare images in chat, with 500+ prompts, gallery, multi-model workflows and ComfyUI.",
+      "stars": 2093,
+      "created_at": "2026-08-17T10:16:37Z",
+      "pool": "newcomer",
       "domains": [
         "Agent"
       ],
       "forms": [
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 20,
-      "added_previous": 22,
-      "velocity": 20.0,
-      "acceleration": -2.0,
-      "p_added": 79.39,
-      "p_accel": 75.91,
-      "score": 77.65,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 28,
-      "repo_id": 1273558528,
-      "full_name": "awdr74100/figwright",
-      "url": "https://github.com/awdr74100/figwright",
-      "description": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.",
-      "stars": 1699,
-      "created_at": "2026-06-18T16:34:43Z",
-      "pool": "newcomer",
-      "domains": [
         "Agent",
-        "创作",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施",
+        "Harness",
         "工具",
         "模型"
       ],
       "kinds": [
         "model"
       ],
-      "added": 7,
-      "added_previous": 5,
-      "velocity": 7.0,
-      "acceleration": 2.0,
-      "p_added": 58.33,
-      "p_accel": 96.67,
-      "score": 77.5,
+      "added": 11,
+      "added_previous": 11,
+      "velocity": 11.0,
+      "acceleration": 0.0,
+      "p_added": 75.08,
+      "p_accel": 89.6,
+      "score": 82.34,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 29,
-      "repo_id": 1211925923,
-      "full_name": "cloudflare/cloudflare-os",
-      "url": "https://github.com/cloudflare/cloudflare-os",
-      "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
-      "stars": 11958,
-      "created_at": "2026-04-15T22:22:53Z",
+      "rank": 11,
+      "repo_id": 926087200,
+      "full_name": "xinnan-tech/xiaozhi-esp32-server",
+      "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+      "description": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.",
+      "stars": 11578,
+      "created_at": "2025-02-02T14:25:16Z",
       "pool": "regular",
       "domains": [
         "Agent"
       ],
       "forms": [
-        "Agent"
+        "基础设施"
       ],
       "kinds": [
         "tool"
@@ -846,54 +330,47 @@
       "added_previous": 6,
       "velocity": 7.0,
       "acceleration": 1.0,
-      "p_added": 58.33,
-      "p_accel": 94.95,
-      "score": 76.64,
+      "p_added": 66.53,
+      "p_accel": 95.26,
+      "score": 80.9,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 30,
-      "repo_id": 560704231,
-      "full_name": "run-llama/llama_index",
-      "url": "https://github.com/run-llama/llama_index",
-      "description": "LlamaIndex is the document processing platform for AI",
-      "stars": 53221,
-      "created_at": "2022-11-02T04:24:54Z",
+      "rank": 12,
+      "repo_id": 3671479,
+      "full_name": "nmap/nmap",
+      "url": "https://github.com/nmap/nmap",
+      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
+      "stars": 14247,
+      "created_at": "2012-03-09T14:47:43Z",
       "pool": "regular",
-      "domains": [
-        "Agent",
-        "办公",
-        "基础设施"
-      ],
-      "forms": [
-        "Agent"
-      ],
+      "domains": [],
+      "forms": [],
       "kinds": [
         "tool"
       ],
-      "added": 11,
-      "added_previous": 12,
-      "velocity": 11.0,
-      "acceleration": -1.0,
-      "p_added": 69.9,
-      "p_accel": 82.88,
-      "score": 76.39,
+      "added": 6,
+      "added_previous": 4,
+      "velocity": 6.0,
+      "acceleration": 2.0,
+      "p_added": 62.62,
+      "p_accel": 98.04,
+      "score": 80.33,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 31,
-      "repo_id": 907624056,
-      "full_name": "The-Pocket/PocketFlow",
-      "url": "https://github.com/The-Pocket/PocketFlow",
-      "description": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!",
-      "stars": 11391,
-      "created_at": "2024-12-24T02:43:30Z",
+      "rank": 13,
+      "repo_id": 1112189620,
+      "full_name": "zai-org/Open-AutoGLM",
+      "url": "https://github.com/zai-org/Open-AutoGLM",
+      "description": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
+      "stars": 26759,
+      "created_at": "2025-12-08T09:23:44Z",
       "pool": "regular",
       "domains": [
-        "Agent",
-        "编程"
+        "Agent"
       ],
       "forms": [
         "Agent",
@@ -903,80 +380,166 @@
         "model"
       ],
       "added": 6,
-      "added_previous": 2,
+      "added_previous": 4,
       "velocity": 6.0,
-      "acceleration": 4.0,
-      "p_added": 54.7,
-      "p_accel": 97.73,
-      "score": 76.21,
+      "acceleration": 2.0,
+      "p_added": 62.62,
+      "p_accel": 98.04,
+      "score": 80.33,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 32,
-      "repo_id": 1004147641,
-      "full_name": "microsoft/agent-lightning",
-      "url": "https://github.com/microsoft/agent-lightning",
-      "description": "The absolute trainer to light up AI agents.",
-      "stars": 19079,
-      "created_at": "2025-06-18T07:28:45Z",
-      "pool": "regular",
+      "rank": 14,
+      "repo_id": 1300173275,
+      "full_name": "vshulcz/deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+      "stars": 1809,
+      "created_at": "2026-07-14T07:45:44Z",
+      "pool": "newcomer",
       "domains": [
-        "Agent"
+        "Agent",
+        "编程"
       ],
       "forms": [
-        "Agent"
+        "Agent",
+        "Harness",
+        "基础设施",
+        "工具"
       ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 12,
+      "added_previous": 13,
+      "velocity": 12.0,
+      "acceleration": -1.0,
+      "p_added": 76.42,
+      "p_accel": 82.39,
+      "score": 79.4,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 15,
+      "repo_id": 616372661,
+      "full_name": "binary-husky/gpt_academic",
+      "url": "https://github.com/binary-husky/gpt_academic",
+      "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
+      "stars": 71774,
+      "created_at": "2023-03-20T09:05:13Z",
+      "pool": "regular",
+      "domains": [
+        "办公"
+      ],
+      "forms": [],
       "kinds": [
         "tool"
       ],
       "added": 6,
-      "added_previous": 3,
+      "added_previous": 5,
       "velocity": 6.0,
-      "acceleration": 3.0,
-      "p_added": 54.7,
-      "p_accel": 97.53,
-      "score": 76.11,
+      "acceleration": 1.0,
+      "p_added": 62.62,
+      "p_accel": 95.26,
+      "score": 78.94,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 33,
-      "repo_id": 1350978527,
-      "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
-      "stars": 11778,
-      "created_at": "2026-08-29T23:37:01Z",
+      "rank": 16,
+      "repo_id": 674075444,
+      "full_name": "QwenLM/Qwen",
+      "url": "https://github.com/QwenLM/Qwen",
+      "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
+      "stars": 22158,
+      "created_at": "2023-08-03T04:56:38Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 6,
+      "added_previous": 5,
+      "velocity": 6.0,
+      "acceleration": 1.0,
+      "p_added": 62.62,
+      "p_accel": 95.26,
+      "score": 78.94,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 17,
+      "repo_id": 958531089,
+      "full_name": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "stars": 40967,
+      "created_at": "2025-04-01T10:53:54Z",
       "pool": "regular",
       "domains": [
         "Agent",
-        "研究",
-        "编程"
+        "办公"
       ],
-      "forms": [
-        "基础设施"
-      ],
+      "forms": [],
       "kinds": [
         "tool"
       ],
-      "added": 8,
-      "added_previous": 8,
-      "velocity": 8.0,
-      "acceleration": 0.0,
-      "p_added": 61.57,
-      "p_accel": 90.4,
-      "score": 75.98,
+      "added": 11,
+      "added_previous": 12,
+      "velocity": 11.0,
+      "acceleration": -1.0,
+      "p_added": 75.08,
+      "p_accel": 82.39,
+      "score": 78.73,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 34,
+      "rank": 18,
+      "repo_id": 1460814476,
+      "full_name": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 1521,
+      "created_at": "2026-11-17T02:25:25Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "创作",
+        "办公",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 5,
+      "added_previous": 0,
+      "velocity": 5.0,
+      "acceleration": 5.0,
+      "p_added": 57.93,
+      "p_accel": 99.43,
+      "score": 78.68,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 19,
       "repo_id": 640079149,
       "full_name": "The-Vibe-Company/quivr",
       "url": "https://github.com/The-Vibe-Company/quivr",
       "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
-      "stars": 39686,
+      "stars": 39691,
       "created_at": "2023-05-12T23:53:30Z",
       "pool": "regular",
       "domains": [
@@ -989,347 +552,188 @@
       "kinds": [
         "tool"
       ],
-      "added": 6,
-      "added_previous": 4,
-      "velocity": 6.0,
-      "acceleration": 2.0,
-      "p_added": 54.7,
-      "p_accel": 96.67,
-      "score": 75.68,
+      "added": 5,
+      "added_previous": 1,
+      "velocity": 5.0,
+      "acceleration": 4.0,
+      "p_added": 57.93,
+      "p_accel": 99.18,
+      "score": 78.55,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 35,
-      "repo_id": 1231148626,
-      "full_name": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "stars": 24581,
-      "created_at": "2026-05-06T17:17:05Z",
+      "rank": 20,
+      "repo_id": 1007222028,
+      "full_name": "openai/gpt-oss",
+      "url": "https://github.com/openai/gpt-oss",
+      "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
+      "stars": 20606,
+      "created_at": "2025-06-23T16:43:33Z",
       "pool": "regular",
+      "domains": [],
+      "forms": [
+        "模型"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 5,
+      "added_previous": 2,
+      "velocity": 5.0,
+      "acceleration": 3.0,
+      "p_added": 57.93,
+      "p_accel": 98.87,
+      "score": 78.4,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 21,
+      "repo_id": 1275653543,
+      "full_name": "fancydirty/mediary-scout",
+      "url": "https://github.com/fancydirty/mediary-scout",
+      "description": "巡影 · 开源 AI 影视自动追更与多网盘媒体库整理工具 / Open-source AI agent for cloud drive media tracking & NAS (夸克 Quark / UC / 115 / 123 / 光鸭 Guangya / 天翼 Tianyi)",
+      "stars": 2068,
+      "created_at": "2026-06-21T01:25:20Z",
+      "pool": "newcomer",
       "domains": [
-        "基础设施"
+        "Agent"
       ],
       "forms": [
+        "Agent",
         "基础设施"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 10,
-      "added_previous": 11,
-      "velocity": 10.0,
-      "acceleration": -1.0,
-      "p_added": 67.42,
-      "p_accel": 82.88,
-      "score": 75.15,
+      "added": 5,
+      "added_previous": 3,
+      "velocity": 5.0,
+      "acceleration": 2.0,
+      "p_added": 57.93,
+      "p_accel": 98.04,
+      "score": 77.99,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 36,
-      "repo_id": 953521037,
-      "full_name": "DayuanJiang/next-ai-draw-io",
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-      "stars": 37511,
-      "created_at": "2025-03-23T15:03:48Z",
+      "rank": 22,
+      "repo_id": 849239437,
+      "full_name": "QwenLM/Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+      "stars": 20326,
+      "created_at": "2024-08-29T08:30:38Z",
       "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
+      "domains": [],
       "forms": [
-        "Harness",
-        "基础设施",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 5,
+      "added_previous": 4,
+      "velocity": 5.0,
+      "acceleration": 1.0,
+      "p_added": 57.93,
+      "p_accel": 95.26,
+      "score": 76.6,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 23,
+      "repo_id": 1276853525,
+      "full_name": "ciddwd/overlay-translator",
+      "url": "https://github.com/ciddwd/overlay-translator",
+      "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
+      "stars": 1551,
+      "created_at": "2026-06-22T10:58:05Z",
+      "pool": "newcomer",
+      "domains": [],
+      "forms": [
         "工具"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 18,
-      "added_previous": 21,
-      "velocity": 18.0,
-      "acceleration": -3.0,
-      "p_added": 78.18,
-      "p_accel": 70.0,
-      "score": 74.09,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 37,
-      "repo_id": 1287804060,
-      "full_name": "aipoch/open-science",
-      "url": "https://github.com/aipoch/open-science",
-      "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
-      "stars": 4964,
-      "created_at": "2026-07-03T02:50:10Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "研究"
-      ],
-      "forms": [
-        "Agent",
-        "工具",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
       "added": 5,
-      "added_previous": 1,
+      "added_previous": 4,
       "velocity": 5.0,
-      "acceleration": 4.0,
-      "p_added": 49.49,
-      "p_accel": 97.73,
-      "score": 73.61,
+      "acceleration": 1.0,
+      "p_added": 57.93,
+      "p_accel": 95.26,
+      "score": 76.6,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 38,
-      "repo_id": 1130564872,
-      "full_name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 92777,
-      "created_at": "2026-01-08T17:26:06Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 194,
-      "added_previous": 202,
-      "velocity": 194.0,
-      "acceleration": -8.0,
-      "p_added": 98.28,
-      "p_accel": 47.98,
-      "score": 73.13,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 39,
-      "repo_id": 684031003,
-      "full_name": "dataelement/bisheng",
-      "url": "https://github.com/dataelement/bisheng",
-      "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
-      "stars": 12582,
-      "created_at": "2023-08-28T10:00:24Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "基础设施",
-        "研究"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 5,
-      "added_previous": 3,
-      "velocity": 5.0,
-      "acceleration": 2.0,
-      "p_added": 49.49,
-      "p_accel": 96.67,
-      "score": 73.08,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 40,
-      "repo_id": 998428732,
-      "full_name": "BeehiveInnovations/pal-mcp-server",
-      "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
-      "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
-      "stars": 11904,
-      "created_at": "2025-06-08T15:36:50Z",
+      "rank": 24,
+      "repo_id": 234739976,
+      "full_name": "medusajs/medusa",
+      "url": "https://github.com/medusajs/medusa",
+      "description": "The world's most flexible commerce platform for agents and developers",
+      "stars": 37696,
+      "created_at": "2020-01-18T13:39:04Z",
       "pool": "regular",
       "domains": [
         "Agent",
         "编程"
       ],
       "forms": [
-        "基础设施",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 5,
-      "added_previous": 3,
-      "velocity": 5.0,
-      "acceleration": 2.0,
-      "p_added": 49.49,
-      "p_accel": 96.67,
-      "score": 73.08,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 41,
-      "repo_id": 1164832776,
-      "full_name": "cft0808/edict",
-      "url": "https://github.com/cft0808/edict",
-      "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
-      "stars": 17171,
-      "created_at": "2026-02-23T14:35:04Z",
-      "pool": "regular",
-      "domains": [
         "Agent"
       ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 5,
-      "added_previous": 3,
-      "velocity": 5.0,
-      "acceleration": 2.0,
-      "p_added": 49.49,
-      "p_accel": 96.67,
-      "score": 73.08,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 42,
-      "repo_id": 780737106,
-      "full_name": "SWE-agent/SWE-agent",
-      "url": "https://github.com/SWE-agent/SWE-agent",
-      "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] ",
-      "stars": 20967,
-      "created_at": "2024-04-02T04:09:47Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 6,
-      "added_previous": 6,
-      "velocity": 6.0,
-      "acceleration": 0.0,
-      "p_added": 54.7,
-      "p_accel": 90.4,
-      "score": 72.55,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 43,
-      "repo_id": 21467110,
-      "full_name": "explosion/spaCy",
-      "url": "https://github.com/explosion/spaCy",
-      "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
-      "stars": 34136,
-      "created_at": "2014-07-03T15:15:40Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
       "kinds": [
         "tool"
       ],
-      "added": 5,
-      "added_previous": 4,
-      "velocity": 5.0,
-      "acceleration": 1.0,
-      "p_added": 49.49,
-      "p_accel": 94.95,
-      "score": 72.22,
+      "added": 14,
+      "added_previous": 16,
+      "velocity": 14.0,
+      "acceleration": -2.0,
+      "p_added": 78.84,
+      "p_accel": 74.25,
+      "score": 76.54,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 44,
-      "repo_id": 286301447,
-      "full_name": "neuml/txtai",
-      "url": "https://github.com/neuml/txtai",
-      "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
-      "stars": 13836,
-      "created_at": "2020-08-09T19:14:59Z",
+      "rank": 25,
+      "repo_id": 1054790989,
+      "full_name": "openchamber/openchamber",
+      "url": "https://github.com/openchamber/openchamber",
+      "description": "Agentic Development Environment based on OpenCode AI agent",
+      "stars": 13703,
+      "created_at": "2025-09-11T10:34:59Z",
       "pool": "regular",
       "domains": [
         "Agent"
       ],
       "forms": [
-        "Agent",
-        "基础设施",
-        "模型"
+        "Agent"
       ],
       "kinds": [
-        "model"
+        "tool"
       ],
-      "added": 5,
-      "added_previous": 4,
-      "velocity": 5.0,
-      "acceleration": 1.0,
-      "p_added": 49.49,
-      "p_accel": 94.95,
-      "score": 72.22,
+      "added": 14,
+      "added_previous": 16,
+      "velocity": 14.0,
+      "acceleration": -2.0,
+      "p_added": 78.84,
+      "p_accel": 74.25,
+      "score": 76.54,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 45,
-      "repo_id": 823430322,
-      "full_name": "QwenAudio/CosyVoice",
-      "url": "https://github.com/QwenAudio/CosyVoice",
-      "description": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
-      "stars": 24713,
-      "created_at": "2024-07-03T02:59:22Z",
-      "pool": "regular",
-      "domains": [
-        "创作",
-        "基础设施"
-      ],
-      "forms": [
-        "基础设施",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 7,
-      "added_previous": 8,
-      "velocity": 7.0,
-      "acceleration": -1.0,
-      "p_added": 58.33,
-      "p_accel": 82.88,
-      "score": 70.61,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 46,
-      "repo_id": 870189331,
-      "full_name": "simular-ai/Agent-S",
-      "url": "https://github.com/simular-ai/Agent-S",
-      "description": "Agent S: the state-of-the-art open source computer use agents",
-      "stars": 13163,
-      "created_at": "2024-10-09T15:43:12Z",
+      "rank": 26,
+      "repo_id": 1251775733,
+      "full_name": "helloianneo/ian-xiaohei-illustrations",
+      "url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
+      "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+      "stars": 13530,
+      "created_at": "2026-05-27T22:47:56Z",
       "pool": "regular",
       "domains": [
         "Agent",
@@ -1341,27 +745,255 @@
       "kinds": [
         "tool"
       ],
-      "added": 7,
-      "added_previous": 8,
-      "velocity": 7.0,
-      "acceleration": -1.0,
-      "p_added": 58.33,
-      "p_accel": 82.88,
-      "score": 70.61,
+      "added": 6,
+      "added_previous": 6,
+      "velocity": 6.0,
+      "acceleration": 0.0,
+      "p_added": 62.62,
+      "p_accel": 89.6,
+      "score": 76.11,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 47,
-      "repo_id": 679343504,
-      "full_name": "topoteretes/cognee",
-      "url": "https://github.com/topoteretes/cognee",
-      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
-      "stars": 33956,
-      "created_at": "2023-08-16T16:16:33Z",
+      "rank": 27,
+      "repo_id": 26783295,
+      "full_name": "Kong/kong",
+      "url": "https://github.com/Kong/kong",
+      "description": "🦍 The API and AI Gateway",
+      "stars": 44477,
+      "created_at": "2014-11-17T23:56:08Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "基础设施"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 0,
+      "velocity": 4.0,
+      "acceleration": 4.0,
+      "p_added": 52.21,
+      "p_accel": 99.18,
+      "score": 75.7,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 28,
+      "repo_id": 205679232,
+      "full_name": "flipped-aurora/gin-vue-admin",
+      "url": "https://github.com/flipped-aurora/gin-vue-admin",
+      "description": "🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能。",
+      "stars": 25171,
+      "created_at": "2019-09-01T13:22:35Z",
       "pool": "regular",
       "domains": [
         "Agent"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 0,
+      "velocity": 4.0,
+      "acceleration": 4.0,
+      "p_added": 52.21,
+      "p_accel": 99.18,
+      "score": 75.7,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 29,
+      "repo_id": 145693916,
+      "full_name": "kornia/kornia",
+      "url": "https://github.com/kornia/kornia",
+      "description": "🐍 Geometric Computer Vision Library for Spatial AI",
+      "stars": 12548,
+      "created_at": "2018-08-22T10:31:37Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 1,
+      "velocity": 4.0,
+      "acceleration": 3.0,
+      "p_added": 52.21,
+      "p_accel": 98.87,
+      "score": 75.54,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 30,
+      "repo_id": 1334384058,
+      "full_name": "DDDMUC/dsh-free-search",
+      "url": "https://github.com/DDDMUC/dsh-free-search",
+      "description": "为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用。Free web search provider for DeepSeek Harness:usable even without an API key.",
+      "stars": 2048,
+      "created_at": "2026-08-14T16:42:17Z",
+      "pool": "newcomer",
+      "domains": [],
+      "forms": [
+        "Harness",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 12,
+      "added_previous": 14,
+      "velocity": 12.0,
+      "acceleration": -2.0,
+      "p_added": 76.42,
+      "p_accel": 74.25,
+      "score": 75.33,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 31,
+      "repo_id": 1085086903,
+      "full_name": "EverMind-AI/EverOS",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+      "stars": 14090,
+      "created_at": "2025-10-28T15:09:32Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent",
+        "Harness",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 2,
+      "velocity": 4.0,
+      "acceleration": 2.0,
+      "p_added": 52.21,
+      "p_accel": 98.04,
+      "score": 75.13,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 32,
+      "repo_id": 1182547092,
+      "full_name": "NVIDIA/NemoClaw",
+      "url": "https://github.com/NVIDIA/NemoClaw",
+      "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
+      "stars": 23196,
+      "created_at": "2026-03-15T17:04:09Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "基础设施"
+      ],
+      "forms": [
+        "Agent",
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 5,
+      "added_previous": 5,
+      "velocity": 5.0,
+      "acceleration": 0.0,
+      "p_added": 57.93,
+      "p_accel": 89.6,
+      "score": 73.76,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 33,
+      "repo_id": 1349253750,
+      "full_name": "Nanako0129/sepia",
+      "url": "https://github.com/Nanako0129/sepia",
+      "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+      "stars": 4089,
+      "created_at": "2026-08-28T05:56:49Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "研究",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 5,
+      "added_previous": 5,
+      "velocity": 5.0,
+      "acceleration": 0.0,
+      "p_added": 57.93,
+      "p_accel": 89.6,
+      "score": 73.76,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 34,
+      "repo_id": 1368569221,
+      "full_name": "sixtysevenlf/dsh-blender-plugin",
+      "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "description": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。",
+      "stars": 2485,
+      "created_at": "2026-09-13T16:07:04Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "建模"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 3,
+      "velocity": 4.0,
+      "acceleration": 1.0,
+      "p_added": 52.21,
+      "p_accel": 95.26,
+      "score": 73.74,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 35,
+      "repo_id": 1424207105,
+      "full_name": "HeyChengC/wallstreet-explainer",
+      "url": "https://github.com/HeyChengC/wallstreet-explainer",
+      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
+      "stars": 1546,
+      "created_at": "2026-10-18T09:33:56Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "编程"
       ],
       "forms": [
         "Agent"
@@ -1369,28 +1001,29 @@
       "kinds": [
         "tool"
       ],
-      "added": 16,
-      "added_previous": 20,
-      "velocity": 16.0,
-      "acceleration": -4.0,
-      "p_added": 76.31,
-      "p_accel": 64.55,
-      "score": 70.43,
+      "added": 4,
+      "added_previous": 3,
+      "velocity": 4.0,
+      "acceleration": 1.0,
+      "p_added": 52.21,
+      "p_accel": 95.26,
+      "score": 73.74,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 48,
-      "repo_id": 130688011,
-      "full_name": "meilisearch/meilisearch",
-      "url": "https://github.com/meilisearch/meilisearch",
-      "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-      "stars": 60193,
-      "created_at": "2018-04-23T11:45:28Z",
+      "rank": 36,
+      "repo_id": 527591471,
+      "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "description": "Stable Diffusion web UI",
+      "stars": 165429,
+      "created_at": "2022-08-22T14:05:26Z",
       "pool": "regular",
-      "domains": [],
+      "domains": [
+        "创作"
+      ],
       "forms": [
-        "基础设施",
         "工具"
       ],
       "kinds": [
@@ -1400,85 +1033,24 @@
       "added_previous": 11,
       "velocity": 9.0,
       "acceleration": -2.0,
-      "p_added": 64.7,
-      "p_accel": 75.91,
-      "score": 70.3,
+      "p_added": 71.27,
+      "p_accel": 74.25,
+      "score": 72.76,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 49,
-      "repo_id": 1318187016,
-      "full_name": "genspark-ai/genoffice",
-      "url": "https://github.com/genspark-ai/genoffice",
-      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stars": 14403,
-      "created_at": "2026-07-31T09:40:58Z",
+      "rank": 37,
+      "repo_id": 146327667,
+      "full_name": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "A high-performance observability data pipeline.",
+      "stars": 23148,
+      "created_at": "2018-08-27T16:57:34Z",
       "pool": "regular",
       "domains": [
         "Agent",
-        "办公",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 173,
-      "added_previous": 183,
-      "velocity": 173.0,
-      "acceleration": -10.0,
-      "p_added": 97.98,
-      "p_accel": 42.22,
-      "score": 70.1,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 50,
-      "repo_id": 285864199,
-      "full_name": "zeromicro/go-zero",
-      "url": "https://github.com/zeromicro/go-zero",
-      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
-      "stars": 33465,
-      "created_at": "2020-08-07T15:37:57Z",
-      "pool": "regular",
-      "domains": [
-        "办公",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "基础设施",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 1,
-      "velocity": 4.0,
-      "acceleration": 3.0,
-      "p_added": 42.53,
-      "p_accel": 97.53,
-      "score": 70.03,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 51,
-      "repo_id": 1173152133,
-      "full_name": "BigBodyCobain/Shadowbroker",
-      "url": "https://github.com/BigBodyCobain/Shadowbroker",
-      "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
-      "stars": 11931,
-      "created_at": "2026-03-05T03:59:55Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
+        "基础设施"
       ],
       "forms": [
         "Agent"
@@ -1486,110 +1058,25 @@
       "kinds": [
         "tool"
       ],
-      "added": 5,
-      "added_previous": 5,
-      "velocity": 5.0,
-      "acceleration": 0.0,
-      "p_added": 49.49,
-      "p_accel": 90.4,
-      "score": 69.95,
+      "added": 6,
+      "added_previous": 7,
+      "velocity": 6.0,
+      "acceleration": -1.0,
+      "p_added": 62.62,
+      "p_accel": 82.39,
+      "score": 72.5,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 52,
-      "repo_id": 904490600,
-      "full_name": "krillinai/OpenCreator",
-      "url": "https://github.com/krillinai/OpenCreator",
-      "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
-      "stars": 15042,
-      "created_at": "2024-12-17T01:59:22Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "办公",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 15,
-      "added_previous": 19,
-      "velocity": 15.0,
-      "acceleration": -4.0,
-      "p_added": 75.15,
-      "p_accel": 64.55,
-      "score": 69.85,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 53,
-      "repo_id": 644235905,
-      "full_name": "liguodongiot/llm-action",
-      "url": "https://github.com/liguodongiot/llm-action",
-      "description": "本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）",
-      "stars": 25327,
-      "created_at": "2023-05-23T05:29:16Z",
-      "pool": "regular",
-      "domains": [
-        "基础设施"
-      ],
-      "forms": [
-        "基础设施"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 2,
-      "velocity": 4.0,
-      "acceleration": 2.0,
-      "p_added": 42.53,
-      "p_accel": 96.67,
-      "score": 69.6,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 54,
-      "repo_id": 752925682,
-      "full_name": "QwenLM/Qwen3",
-      "url": "https://github.com/QwenLM/Qwen3",
-      "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.",
-      "stars": 27808,
-      "created_at": "2024-02-05T05:45:08Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 4,
-      "added_previous": 2,
-      "velocity": 4.0,
-      "acceleration": 2.0,
-      "p_added": 42.53,
-      "p_accel": 96.67,
-      "score": 69.6,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 55,
-      "repo_id": 1277477208,
-      "full_name": "langchain-ai/openwiki",
-      "url": "https://github.com/langchain-ai/openwiki",
-      "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
-      "stars": 18338,
-      "created_at": "2026-06-22T23:48:26Z",
-      "pool": "regular",
+      "rank": 38,
+      "repo_id": 1378978937,
+      "full_name": "sqfcyily/deva",
+      "url": "https://github.com/sqfcyily/deva",
+      "description": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
+      "stars": 2033,
+      "created_at": "2026-09-21T02:22:52Z",
+      "pool": "newcomer",
       "domains": [
         "Agent",
         "编程"
@@ -1605,627 +1092,104 @@
       "added_previous": 7,
       "velocity": 6.0,
       "acceleration": -1.0,
-      "p_added": 54.7,
-      "p_accel": 82.88,
-      "score": 68.79,
+      "p_added": 62.62,
+      "p_accel": 82.39,
+      "score": 72.5,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 56,
-      "repo_id": 204164353,
-      "full_name": "kestra-io/kestra",
-      "url": "https://github.com/kestra-io/kestra",
-      "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
-      "stars": 30504,
-      "created_at": "2019-08-24T13:56:15Z",
+      "rank": 39,
+      "repo_id": 1397016507,
+      "full_name": "rehan-remade/universal-modder",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+      "stars": 10152,
+      "created_at": "2026-09-30T05:00:35Z",
       "pool": "regular",
       "domains": [
         "Agent",
+        "创作",
+        "建模",
         "编程"
       ],
       "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 8,
-      "added_previous": 10,
-      "velocity": 8.0,
-      "acceleration": -2.0,
-      "p_added": 61.57,
-      "p_accel": 75.91,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 57,
-      "repo_id": 83050680,
-      "full_name": "eclipse-theia/theia",
-      "url": "https://github.com/eclipse-theia/theia",
-      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
-      "stars": 21821,
-      "created_at": "2017-02-24T14:42:05Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
-        "基础设施",
-        "工具",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 4,
-      "added_previous": 3,
-      "velocity": 4.0,
-      "acceleration": 1.0,
-      "p_added": 42.53,
-      "p_accel": 94.95,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 58,
-      "repo_id": 239201565,
-      "full_name": "serengil/deepface",
-      "url": "https://github.com/serengil/deepface",
-      "description": "A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python",
-      "stars": 23791,
-      "created_at": "2020-02-08T20:42:28Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 3,
-      "velocity": 4.0,
-      "acceleration": 1.0,
-      "p_added": 42.53,
-      "p_accel": 94.95,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 59,
-      "repo_id": 541798154,
-      "full_name": "Unstructured-IO/unstructured",
-      "url": "https://github.com/Unstructured-IO/unstructured",
-      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
-      "stars": 15847,
-      "created_at": "2022-09-26T21:53:41Z",
-      "pool": "regular",
-      "domains": [
-        "办公"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 3,
-      "velocity": 4.0,
-      "acceleration": 1.0,
-      "p_added": 42.53,
-      "p_accel": 94.95,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 60,
-      "repo_id": 750678695,
-      "full_name": "xming521/WeClone",
-      "url": "https://github.com/xming521/WeClone",
-      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
-      "stars": 18473,
-      "created_at": "2024-01-31T05:11:12Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "replica"
-      ],
-      "added": 4,
-      "added_previous": 3,
-      "velocity": 4.0,
-      "acceleration": 1.0,
-      "p_added": 42.53,
-      "p_accel": 94.95,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 61,
-      "repo_id": 811675345,
-      "full_name": "zoicware/RemoveWindowsAI",
-      "url": "https://github.com/zoicware/RemoveWindowsAI",
-      "description": "Force Remove Copilot, Recall and More in Windows 11",
-      "stars": 13604,
-      "created_at": "2024-06-07T04:37:20Z",
-      "pool": "regular",
-      "domains": [
-        "编程"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 3,
-      "velocity": 4.0,
-      "acceleration": 1.0,
-      "p_added": 42.53,
-      "p_accel": 94.95,
-      "score": 68.74,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 62,
-      "repo_id": 614765452,
-      "full_name": "Significant-Gravitas/AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188444,
-      "created_at": "2023-03-16T09:21:07Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 25,
-      "added_previous": 31,
-      "velocity": 25.0,
-      "acceleration": -6.0,
-      "p_added": 82.22,
-      "p_accel": 55.2,
-      "score": 68.71,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 63,
-      "repo_id": 1147094660,
-      "full_name": "HKUDS/nanobot",
-      "url": "https://github.com/HKUDS/nanobot",
-      "description": "Your lightweight open-source personal agent.",
-      "stars": 50696,
-      "created_at": "2026-02-01T07:16:15Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 17,
-      "added_previous": 22,
-      "velocity": 17.0,
-      "acceleration": -5.0,
-      "p_added": 77.27,
-      "p_accel": 59.44,
-      "score": 68.36,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 64,
-      "repo_id": 866513204,
-      "full_name": "HKUDS/LightRAG",
-      "url": "https://github.com/HKUDS/LightRAG",
-      "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
-      "stars": 41118,
-      "created_at": "2024-10-02T11:57:54Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 9,
-      "added_previous": 12,
-      "velocity": 9.0,
-      "acceleration": -3.0,
-      "p_added": 64.7,
-      "p_accel": 70.0,
-      "score": 67.35,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 65,
-      "repo_id": 1080070047,
-      "full_name": "Jeffallan/claude-skills",
-      "url": "https://github.com/Jeffallan/claude-skills",
-      "description": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-      "stars": 12665,
-      "created_at": "2025-10-20T20:27:22Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 9,
-      "added_previous": 12,
-      "velocity": 9.0,
-      "acceleration": -3.0,
-      "p_added": 64.7,
-      "p_accel": 70.0,
-      "score": 67.35,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 66,
-      "repo_id": 1439885901,
-      "full_name": "N1nEmAn/sapper-v2",
-      "url": "https://github.com/N1nEmAn/sapper-v2",
-      "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
-      "stars": 3002,
-      "created_at": "2026-10-30T15:12:35Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 9,
-      "added_previous": 12,
-      "velocity": 9.0,
-      "acceleration": -3.0,
-      "p_added": 64.7,
-      "p_accel": 70.0,
-      "score": 67.35,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 67,
-      "repo_id": 1207091162,
-      "full_name": "yizhiyanhua-ai/fireworks-tech-graph",
-      "url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
-      "description": "Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns.",
-      "stars": 12175,
-      "created_at": "2026-04-10T15:07:10Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 7,
-      "added_previous": 9,
-      "velocity": 7.0,
-      "acceleration": -2.0,
-      "p_added": 58.33,
-      "p_accel": 75.91,
-      "score": 67.12,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 68,
-      "repo_id": 1433974029,
-      "full_name": "benjitaylor/skills",
-      "url": "https://github.com/benjitaylor/skills",
-      "description": "Skills for AI coding agents.",
-      "stars": 4654,
-      "created_at": "2026-10-26T06:08:56Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Harness"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 23,
-      "added_previous": 30,
-      "velocity": 23.0,
-      "acceleration": -7.0,
-      "p_added": 81.52,
-      "p_accel": 51.72,
-      "score": 66.62,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 69,
-      "repo_id": 1198539,
-      "full_name": "lutzroeder/netron",
-      "url": "https://github.com/lutzroeder/netron",
-      "description": "Visualizer for neural network, deep learning and machine learning models",
-      "stars": 33787,
-      "created_at": "2010-12-26T12:53:43Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 4,
-      "velocity": 4.0,
-      "acceleration": 0.0,
-      "p_added": 42.53,
-      "p_accel": 90.4,
-      "score": 66.46,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 70,
-      "repo_id": 637924634,
-      "full_name": "vibrantlabsai/ragas",
-      "url": "https://github.com/vibrantlabsai/ragas",
-      "description": "Supercharge Your LLM Application Evaluations 🚀",
-      "stars": 16590,
-      "created_at": "2023-05-08T17:48:04Z",
-      "pool": "regular",
-      "domains": [
-        "研究"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 4,
-      "velocity": 4.0,
-      "acceleration": 0.0,
-      "p_added": 42.53,
-      "p_accel": 90.4,
-      "score": 66.46,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 71,
-      "repo_id": 784546140,
-      "full_name": "jina-ai/reader",
-      "url": "https://github.com/jina-ai/reader",
-      "description": "Convert any URL to an LLM-friendly input with a simple prefix https://r.jina.ai/",
-      "stars": 12330,
-      "created_at": "2024-04-10T04:05:06Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [
-        "基础设施"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 4,
-      "added_previous": 4,
-      "velocity": 4.0,
-      "acceleration": 0.0,
-      "p_added": 42.53,
-      "p_accel": 90.4,
-      "score": 66.46,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 72,
-      "repo_id": 122758193,
-      "full_name": "k4yt3x/video2x",
-      "url": "https://github.com/k4yt3x/video2x",
-      "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
-      "stars": 23067,
-      "created_at": "2018-02-24T16:34:41Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 13,
-      "added_previous": 18,
-      "velocity": 13.0,
-      "acceleration": -5.0,
-      "p_added": 73.28,
-      "p_accel": 59.44,
-      "score": 66.36,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 73,
-      "repo_id": 943398999,
-      "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
-      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-      "stars": 145132,
-      "created_at": "2025-03-05T16:38:29Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "Harness",
         "工具"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 13,
-      "added_previous": 18,
-      "velocity": 13.0,
-      "acceleration": -5.0,
-      "p_added": 73.28,
-      "p_accel": 59.44,
-      "score": 66.36,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 74,
-      "repo_id": 68619379,
-      "full_name": "bbfamily/abu",
-      "url": "https://github.com/bbfamily/abu",
-      "description": "阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构",
-      "stars": 19384,
-      "created_at": "2016-09-19T15:31:53Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 5,
-      "added_previous": 6,
-      "velocity": 5.0,
+      "added": 6,
+      "added_previous": 7,
+      "velocity": 6.0,
       "acceleration": -1.0,
-      "p_added": 49.49,
-      "p_accel": 82.88,
-      "score": 66.19,
+      "p_added": 62.62,
+      "p_accel": 82.39,
+      "score": 72.5,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 75,
-      "repo_id": 321960447,
-      "full_name": "openai/CLIP",
-      "url": "https://github.com/openai/CLIP",
-      "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
-      "stars": 34724,
-      "created_at": "2020-12-16T11:24:42Z",
+      "rank": 40,
+      "repo_id": 569509049,
+      "full_name": "UFund-Me/Qbot",
+      "url": "https://github.com/UFund-Me/Qbot",
+      "description": "[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant",
+      "stars": 18925,
+      "created_at": "2022-11-23T01:37:43Z",
       "pool": "regular",
       "domains": [
+        "基础设施",
         "研究"
       ],
       "forms": [],
       "kinds": [
-        "tool"
+        "replica"
       ],
-      "added": 5,
-      "added_previous": 6,
-      "velocity": 5.0,
-      "acceleration": -1.0,
-      "p_added": 49.49,
-      "p_accel": 82.88,
-      "score": 66.19,
+      "added": 3,
+      "added_previous": 1,
+      "velocity": 3.0,
+      "acceleration": 2.0,
+      "p_added": 44.34,
+      "p_accel": 98.04,
+      "score": 71.19,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 76,
-      "repo_id": 1156960719,
-      "full_name": "millionco/react-doctor",
-      "url": "https://github.com/millionco/react-doctor",
-      "description": "Your agent writes bad React. This catches it",
-      "stars": 15307,
-      "created_at": "2026-02-13T09:02:13Z",
+      "rank": 41,
+      "repo_id": 608057177,
+      "full_name": "bbycroft/llm-viz",
+      "url": "https://github.com/bbycroft/llm-viz",
+      "description": "3D Visualization of an GPT-style LLM",
+      "stars": 5624,
+      "created_at": "2023-03-01T08:24:43Z",
       "pool": "regular",
       "domains": [
-        "Agent",
-        "编程"
+        "建模"
       ],
-      "forms": [
-        "Agent"
-      ],
+      "forms": [],
       "kinds": [
         "tool"
       ],
-      "added": 5,
-      "added_previous": 6,
-      "velocity": 5.0,
-      "acceleration": -1.0,
-      "p_added": 49.49,
-      "p_accel": 82.88,
-      "score": 66.19,
+      "added": 3,
+      "added_previous": 1,
+      "velocity": 3.0,
+      "acceleration": 2.0,
+      "p_added": 44.34,
+      "p_accel": 98.04,
+      "score": 71.19,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 77,
-      "repo_id": 1197569406,
-      "full_name": "NanmiCoder/cc-haha",
-      "url": "https://github.com/NanmiCoder/cc-haha",
-      "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
-      "stars": 15802,
-      "created_at": "2026-03-31T17:30:14Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "工具",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 5,
-      "added_previous": 6,
-      "velocity": 5.0,
-      "acceleration": -1.0,
-      "p_added": 49.49,
-      "p_accel": 82.88,
-      "score": 66.19,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 78,
-      "repo_id": 910986056,
-      "full_name": "browser-use/web-ui",
-      "url": "https://github.com/browser-use/web-ui",
-      "description": "🖥️ Run AI Agent in your browser.",
-      "stars": 16693,
-      "created_at": "2025-01-02T01:29:44Z",
+      "rank": 42,
+      "repo_id": 1001452682,
+      "full_name": "bytedance/trae-agent",
+      "url": "https://github.com/bytedance/trae-agent",
+      "description": "Trae Agent is an LLM-based agent for general purpose software engineering tasks.",
+      "stars": 12245,
+      "created_at": "2025-06-13T12:05:15Z",
       "pool": "regular",
       "domains": [
         "Agent"
@@ -2240,75 +1204,24 @@
       "added_previous": 1,
       "velocity": 3.0,
       "acceleration": 2.0,
-      "p_added": 35.25,
-      "p_accel": 96.67,
-      "score": 65.96,
+      "p_added": 44.34,
+      "p_accel": 98.04,
+      "score": 71.19,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 79,
-      "repo_id": 3671479,
-      "full_name": "nmap/nmap",
-      "url": "https://github.com/nmap/nmap",
-      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
-      "stars": 14243,
-      "created_at": "2012-03-09T14:47:43Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 6,
-      "added_previous": 8,
-      "velocity": 6.0,
-      "acceleration": -2.0,
-      "p_added": 54.7,
-      "p_accel": 75.91,
-      "score": 65.3,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 80,
-      "repo_id": 868173144,
-      "full_name": "kortix-ai/CompanyOS",
-      "url": "https://github.com/kortix-ai/CompanyOS",
-      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-      "stars": 20900,
-      "created_at": "2024-10-05T17:01:01Z",
+      "rank": 43,
+      "repo_id": 1099328966,
+      "full_name": "Piebald-AI/claude-code-system-prompts",
+      "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+      "description": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
+      "stars": 13317,
+      "created_at": "2025-11-18T21:26:33Z",
       "pool": "regular",
       "domains": [
         "Agent",
         "编程"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 6,
-      "added_previous": 8,
-      "velocity": 6.0,
-      "acceleration": -2.0,
-      "p_added": 54.7,
-      "p_accel": 75.91,
-      "score": 65.3,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 81,
-      "repo_id": 169975410,
-      "full_name": "leon-ai/leon",
-      "url": "https://github.com/leon-ai/leon",
-      "description": "🧠 Leon is your open-source personal assistant.",
-      "stars": 17775,
-      "created_at": "2019-02-10T12:25:12Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "创作"
       ],
       "forms": [
         "Agent"
@@ -2317,337 +1230,50 @@
         "tool"
       ],
       "added": 3,
-      "added_previous": 2,
+      "added_previous": 1,
       "velocity": 3.0,
-      "acceleration": 1.0,
-      "p_added": 35.25,
-      "p_accel": 94.95,
-      "score": 65.1,
+      "acceleration": 2.0,
+      "p_added": 44.34,
+      "p_accel": 98.04,
+      "score": 71.19,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 82,
-      "repo_id": 615403340,
-      "full_name": "dottxt-ai/outlines",
-      "url": "https://github.com/dottxt-ai/outlines",
-      "description": "Structured Outputs",
-      "stars": 16046,
-      "created_at": "2023-03-17T16:01:18Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 3,
-      "added_previous": 2,
-      "velocity": 3.0,
-      "acceleration": 1.0,
-      "p_added": 35.25,
-      "p_accel": 94.95,
-      "score": 65.1,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 83,
-      "repo_id": 895453957,
-      "full_name": "Tencent-Hunyuan/HunyuanVideo",
-      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
-      "description": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
-      "stars": 12888,
-      "created_at": "2024-11-28T08:38:31Z",
-      "pool": "regular",
-      "domains": [
-        "创作"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 3,
-      "added_previous": 2,
-      "velocity": 3.0,
-      "acceleration": 1.0,
-      "p_added": 35.25,
-      "p_accel": 94.95,
-      "score": 65.1,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 84,
-      "repo_id": 306829688,
-      "full_name": "nocobase/nocobase",
-      "url": "https://github.com/nocobase/nocobase",
-      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-      "stars": 25235,
-      "created_at": "2020-10-24T07:27:48Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "工具"
-      ],
-      "kinds": [
-        "replica"
-      ],
-      "added": 11,
-      "added_previous": 16,
-      "velocity": 11.0,
-      "acceleration": -5.0,
-      "p_added": 69.9,
-      "p_accel": 59.44,
-      "score": 64.67,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 85,
-      "repo_id": 1280115203,
-      "full_name": "zhoushoujianwork/easyeda-agent",
-      "url": "https://github.com/zhoushoujianwork/easyeda-agent",
-      "description": "嘉立创 EDA 专业版（EasyEDA Pro）开源 AI 自动化：原理图、PCB 布局布线与工程检查，支持 CLI / Agent Skill / MCP。配套 EdaDesk Desktop 内测版可下载体验。Open-source AI schematic and PCB automation for EasyEDA Pro.",
-      "stars": 1507,
-      "created_at": "2026-06-25T09:29:20Z",
+      "rank": 44,
+      "repo_id": 1456590729,
+      "full_name": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "stars": 2950,
+      "created_at": "2026-11-13T12:45:59Z",
       "pool": "newcomer",
       "domains": [
-        "Agent",
-        "创作",
-        "编程"
+        "基础设施"
       ],
       "forms": [
-        "Agent",
-        "基础设施",
-        "工具"
+        "基础设施"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 11,
-      "added_previous": 16,
-      "velocity": 11.0,
-      "acceleration": -5.0,
-      "p_added": 69.9,
-      "p_accel": 59.44,
-      "score": 64.67,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 86,
-      "repo_id": 136202695,
-      "full_name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "stars": 29188,
-      "created_at": "2018-06-05T16:05:58Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "基础设施",
-        "研究"
-      ],
-      "forms": [
-        "Agent",
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 9,
-      "added_previous": 13,
-      "velocity": 9.0,
+      "added": 17,
+      "added_previous": 21,
+      "velocity": 17.0,
       "acceleration": -4.0,
-      "p_added": 64.7,
-      "p_accel": 64.55,
-      "score": 64.62,
+      "p_added": 80.84,
+      "p_accel": 61.07,
+      "score": 70.96,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 87,
-      "repo_id": 1363399964,
-      "full_name": "viettranx/3dviz-pro-max",
-      "url": "https://github.com/viettranx/3dviz-pro-max",
-      "description": "Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies.",
-      "stars": 1724,
-      "created_at": "2026-09-10T01:42:59Z",
-      "pool": "newcomer",
-      "domains": [
-        "Agent",
-        "创作",
-        "建模",
-        "编程"
-      ],
-      "forms": [
-        "Agent",
-        "工具"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 7,
-      "added_previous": 10,
-      "velocity": 7.0,
-      "acceleration": -3.0,
-      "p_added": 58.33,
-      "p_accel": 70.0,
-      "score": 64.17,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 88,
-      "repo_id": 1204828304,
-      "full_name": "nashsu/llm_wiki",
-      "url": "https://github.com/nashsu/llm_wiki",
-      "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
-      "stars": 22218,
-      "created_at": "2026-04-08T11:24:01Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "工具"
-      ],
-      "kinds": [
-        "replica"
-      ],
-      "added": 12,
-      "added_previous": 18,
-      "velocity": 12.0,
-      "acceleration": -6.0,
-      "p_added": 71.92,
-      "p_accel": 55.2,
-      "score": 63.56,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 89,
-      "repo_id": 676672661,
-      "full_name": "langchain-ai/langgraph",
-      "url": "https://github.com/langchain-ai/langgraph",
-      "description": "Build resilient agents.",
-      "stars": 46184,
-      "created_at": "2023-08-09T18:33:12Z",
-      "pool": "regular",
-      "domains": [
-        "Agent"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 37,
-      "added_previous": 48,
-      "velocity": 37.0,
-      "acceleration": -11.0,
-      "p_added": 87.07,
-      "p_accel": 39.65,
-      "score": 63.36,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 90,
-      "repo_id": 881171866,
-      "full_name": "WEIFENG2333/VideoCaptioner",
-      "url": "https://github.com/WEIFENG2333/VideoCaptioner",
-      "description": "🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtitling.",
-      "stars": 16765,
-      "created_at": "2024-10-31T03:06:23Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 8,
-      "added_previous": 12,
-      "velocity": 8.0,
-      "acceleration": -4.0,
-      "p_added": 61.57,
-      "p_accel": 64.55,
-      "score": 63.06,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 91,
-      "repo_id": 958830659,
-      "full_name": "google/adk-python",
-      "url": "https://github.com/google/adk-python",
-      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-      "stars": 22626,
-      "created_at": "2025-04-01T20:44:40Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "编程"
-      ],
-      "forms": [
-        "Agent"
-      ],
-      "kinds": [
-        "tool"
-      ],
-      "added": 8,
-      "added_previous": 12,
-      "velocity": 8.0,
-      "acceleration": -4.0,
-      "p_added": 61.57,
-      "p_accel": 64.55,
-      "score": 63.06,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 92,
-      "repo_id": 976921297,
-      "full_name": "asgeirtj/system_prompts_leaks",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "stars": 74459,
-      "created_at": "2025-05-03T02:43:56Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "创作",
-        "编程"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 35,
-      "added_previous": 46,
-      "velocity": 35.0,
-      "acceleration": -11.0,
-      "p_added": 86.41,
-      "p_accel": 39.65,
-      "score": 63.03,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 93,
+      "rank": 45,
       "repo_id": 41986369,
       "full_name": "pingcap/tidb",
       "url": "https://github.com/pingcap/tidb",
       "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
-      "stars": 40817,
+      "stars": 40824,
       "created_at": "2015-09-06T04:01:52Z",
       "pool": "regular",
       "domains": [
@@ -2659,28 +1285,1042 @@
       "kinds": [
         "tool"
       ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
+      "added": 4,
+      "added_previous": 4,
+      "velocity": 4.0,
       "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
+      "p_added": 52.21,
+      "p_accel": 89.6,
+      "score": 70.91,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 94,
-      "repo_id": 144849757,
-      "full_name": "labring/sealos",
-      "url": "https://github.com/labring/sealos",
-      "description": "Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.",
-      "stars": 18432,
-      "created_at": "2018-08-15T12:22:50Z",
+      "rank": 46,
+      "repo_id": 479735289,
+      "full_name": "dmMaze/BallonsTranslator",
+      "url": "https://github.com/dmMaze/BallonsTranslator",
+      "description": "深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 | Yet another computer-aided comic/manga translation tool powered by deeplearning",
+      "stars": 5366,
+      "created_at": "2022-04-09T13:31:52Z",
+      "pool": "regular",
+      "domains": [
+        "建模"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 4,
+      "velocity": 4.0,
+      "acceleration": 0.0,
+      "p_added": 52.21,
+      "p_accel": 89.6,
+      "score": 70.91,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 47,
+      "repo_id": 122299416,
+      "full_name": "optuna/optuna",
+      "url": "https://github.com/optuna/optuna",
+      "description": "A hyperparameter optimization framework",
+      "stars": 15171,
+      "created_at": "2018-02-21T06:12:56Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 2,
+      "velocity": 3.0,
+      "acceleration": 1.0,
+      "p_added": 44.34,
+      "p_accel": 95.26,
+      "score": 69.8,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 48,
+      "repo_id": 159152904,
+      "full_name": "jeecgboot/JeecgBoot",
+      "url": "https://github.com/jeecgboot/JeecgBoot",
+      "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+      "stars": 48783,
+      "created_at": "2018-11-26T10:40:00Z",
       "pool": "regular",
       "domains": [
         "Agent",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 2,
+      "velocity": 3.0,
+      "acceleration": 1.0,
+      "p_added": 44.34,
+      "p_accel": 95.26,
+      "score": 69.8,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 49,
+      "repo_id": 590158156,
+      "full_name": "ubicloud/ubicloud",
+      "url": "https://github.com/ubicloud/ubicloud",
+      "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.",
+      "stars": 12466,
+      "created_at": "2023-01-17T19:29:00Z",
+      "pool": "regular",
+      "domains": [
+        "基础设施"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 2,
+      "velocity": 3.0,
+      "acceleration": 1.0,
+      "p_added": 44.34,
+      "p_accel": 95.26,
+      "score": 69.8,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 50,
+      "repo_id": 758197374,
+      "full_name": "emcie-co/parlant",
+      "url": "https://github.com/emcie-co/parlant",
+      "description": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
+      "stars": 18409,
+      "created_at": "2024-02-15T20:16:15Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Harness"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 2,
+      "velocity": 3.0,
+      "acceleration": 1.0,
+      "p_added": 44.34,
+      "p_accel": 95.26,
+      "score": 69.8,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 51,
+      "repo_id": 1285705904,
+      "full_name": "isjiamu/gzh-design-skill",
+      "url": "https://github.com/isjiamu/gzh-design-skill",
+      "description": "把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.",
+      "stars": 4612,
+      "created_at": "2026-07-01T04:28:03Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "创作",
+        "编程"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 2,
+      "velocity": 3.0,
+      "acceleration": 1.0,
+      "p_added": 44.34,
+      "p_accel": 95.26,
+      "score": 69.8,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 52,
+      "repo_id": 778431525,
+      "full_name": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "stars": 37016,
+      "created_at": "2024-03-27T17:57:52Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 9,
+      "added_previous": 12,
+      "velocity": 9.0,
+      "acceleration": -3.0,
+      "p_added": 71.27,
+      "p_accel": 66.84,
+      "score": 69.05,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 53,
+      "repo_id": 1203777920,
+      "full_name": "xbtlin/ai-berkshire",
+      "url": "https://github.com/xbtlin/ai-berkshire",
+      "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies + multi-agent adversarial analysis.",
+      "stars": 17434,
+      "created_at": "2026-04-07T11:19:51Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "研究",
+        "编程"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 9,
+      "added_previous": 12,
+      "velocity": 9.0,
+      "acceleration": -3.0,
+      "p_added": 71.27,
+      "p_accel": 66.84,
+      "score": 69.05,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 54,
+      "repo_id": 609539715,
+      "full_name": "e2b-dev/E2B",
+      "url": "https://github.com/e2b-dev/E2B",
+      "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+      "stars": 15217,
+      "created_at": "2023-03-04T13:41:18Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 6,
+      "added_previous": 8,
+      "velocity": 6.0,
+      "acceleration": -2.0,
+      "p_added": 62.62,
+      "p_accel": 74.25,
+      "score": 68.43,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 55,
+      "repo_id": 964395174,
+      "full_name": "dyad-sh/dyad",
+      "url": "https://github.com/dyad-sh/dyad",
+      "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
+      "stars": 22590,
+      "created_at": "2025-04-11T06:33:48Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 6,
+      "added_previous": 8,
+      "velocity": 6.0,
+      "acceleration": -2.0,
+      "p_added": 62.62,
+      "p_accel": 74.25,
+      "score": 68.43,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 56,
+      "repo_id": 1307001698,
+      "full_name": "FlashML-org/FreeToken",
+      "url": "https://github.com/FlashML-org/FreeToken",
+      "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
+      "stars": 17975,
+      "created_at": "2026-07-20T20:44:11Z",
+      "pool": "regular",
+      "domains": [
+        "基础设施"
+      ],
+      "forms": [
         "基础设施",
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 6,
+      "added_previous": 8,
+      "velocity": 6.0,
+      "acceleration": -2.0,
+      "p_added": 62.62,
+      "p_accel": 74.25,
+      "score": 68.43,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 57,
+      "repo_id": 1379003933,
+      "full_name": "freestylefly/WeChatBridge",
+      "url": "https://github.com/freestylefly/WeChatBridge",
+      "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+      "stars": 2814,
+      "created_at": "2026-09-21T02:54:51Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "办公"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 6,
+      "added_previous": 8,
+      "velocity": 6.0,
+      "acceleration": -2.0,
+      "p_added": 62.62,
+      "p_accel": 74.25,
+      "score": 68.43,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 58,
+      "repo_id": 1343011496,
+      "full_name": "Vincentwei1021/video-talkcraft",
+      "url": "https://github.com/Vincentwei1021/video-talkcraft",
+      "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
+      "stars": 2814,
+      "created_at": "2026-08-22T17:11:05Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "创作",
+        "建模",
+        "编程"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 14,
+      "added_previous": 19,
+      "velocity": 14.0,
+      "acceleration": -5.0,
+      "p_added": 78.84,
+      "p_accel": 56.13,
+      "score": 67.48,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 59,
+      "repo_id": 162405963,
+      "full_name": "gradio-app/gradio",
+      "url": "https://github.com/gradio-app/gradio",
+      "description": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
+      "stars": 44285,
+      "created_at": "2018-12-19T08:24:04Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 5,
+      "velocity": 4.0,
+      "acceleration": -1.0,
+      "p_added": 52.21,
+      "p_accel": 82.39,
+      "score": 67.3,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 60,
+      "repo_id": 1326893710,
+      "full_name": "omdsh-dev/DSH-better-sidebar",
+      "url": "https://github.com/omdsh-dev/DSH-better-sidebar",
+      "description": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
+      "stars": 5469,
+      "created_at": "2026-08-07T16:04:00Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "建模"
+      ],
+      "forms": [
+        "Agent",
+        "Harness",
+        "工具"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 4,
+      "added_previous": 5,
+      "velocity": 4.0,
+      "acceleration": -1.0,
+      "p_added": 52.21,
+      "p_accel": 82.39,
+      "score": 67.3,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 61,
+      "repo_id": 208728772,
+      "full_name": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "stars": 46855,
+      "created_at": "2019-09-16T06:43:43Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "基础设施"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 3,
+      "velocity": 3.0,
+      "acceleration": 0.0,
+      "p_added": 44.34,
+      "p_accel": 89.6,
+      "score": 66.97,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 62,
+      "repo_id": 750678695,
+      "full_name": "xming521/WeClone",
+      "url": "https://github.com/xming521/WeClone",
+      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
+      "stars": 18477,
+      "created_at": "2024-01-31T05:11:12Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "replica"
+      ],
+      "added": 3,
+      "added_previous": 3,
+      "velocity": 3.0,
+      "acceleration": 0.0,
+      "p_added": 44.34,
+      "p_accel": 89.6,
+      "score": 66.97,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 63,
+      "repo_id": 1176129893,
+      "full_name": "tanweai/pua",
+      "url": "https://github.com/tanweai/pua",
+      "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang · ORCID: 0009-0002-7976-4689 · DOI: 10.5281/zenodo.24156132)",
+      "stars": 19988,
+      "created_at": "2026-03-08T16:55:16Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 3,
+      "velocity": 3.0,
+      "acceleration": 0.0,
+      "p_added": 44.34,
+      "p_accel": 89.6,
+      "score": 66.97,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 64,
+      "repo_id": 665613753,
+      "full_name": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "stars": 13345,
+      "created_at": "2023-07-12T15:34:57Z",
+      "pool": "regular",
+      "domains": [
+        "办公"
+      ],
+      "forms": [
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 18,
+      "added_previous": 24,
+      "velocity": 18.0,
+      "acceleration": -6.0,
+      "p_added": 81.46,
+      "p_accel": 51.96,
+      "score": 66.71,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 65,
+      "repo_id": 963223041,
+      "full_name": "koharu-rs/koharu",
+      "url": "https://github.com/koharu-rs/koharu",
+      "description": "ML-powered manga translator, written in Rust.",
+      "stars": 7000,
+      "created_at": "2025-04-09T10:52:34Z",
+      "pool": "regular",
+      "domains": [
+        "基础设施",
+        "建模"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 7,
+      "added_previous": 10,
+      "velocity": 7.0,
+      "acceleration": -3.0,
+      "p_added": 66.53,
+      "p_accel": 66.84,
+      "score": 66.68,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 66,
+      "repo_id": 590604203,
+      "full_name": "TheR1D/shell_gpt",
+      "url": "https://github.com/TheR1D/shell_gpt",
+      "description": "A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks faster and more efficiently.",
+      "stars": 12345,
+      "created_at": "2023-01-18T19:40:11Z",
+      "pool": "regular",
+      "domains": [
+        "办公",
+        "编程"
+      ],
+      "forms": [
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 0,
+      "velocity": 2.0,
+      "acceleration": 2.0,
+      "p_added": 35.22,
+      "p_accel": 98.04,
+      "score": 66.63,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 67,
+      "repo_id": 637096157,
+      "full_name": "langgptai/LangGPT",
+      "url": "https://github.com/langgptai/LangGPT",
+      "description": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
+      "stars": 12790,
+      "created_at": "2023-05-06T13:49:43Z",
+      "pool": "regular",
+      "domains": [
+        "创作"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 0,
+      "velocity": 2.0,
+      "acceleration": 2.0,
+      "p_added": 35.22,
+      "p_accel": 98.04,
+      "score": 66.63,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 68,
+      "repo_id": 762303728,
+      "full_name": "n8n-io/self-hosted-ai-starter-kit",
+      "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "description": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
+      "stars": 15443,
+      "created_at": "2024-02-23T13:56:32Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 0,
+      "velocity": 2.0,
+      "acceleration": 2.0,
+      "p_added": 35.22,
+      "p_accel": 98.04,
+      "score": 66.63,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 69,
+      "repo_id": 1290658774,
+      "full_name": "dexmal/opendm",
+      "url": "https://github.com/dexmal/opendm",
+      "description": "An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
+      "stars": 2738,
+      "created_at": "2026-07-06T06:10:23Z",
+      "pool": "newcomer",
+      "domains": [],
+      "forms": [
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 2,
+      "added_previous": 0,
+      "velocity": 2.0,
+      "acceleration": 2.0,
+      "p_added": 35.22,
+      "p_accel": 98.04,
+      "score": 66.63,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 70,
+      "repo_id": 1361693766,
+      "full_name": "Vincentwei1021/anything2explainer",
+      "url": "https://github.com/Vincentwei1021/anything2explainer",
+      "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
+      "stars": 4055,
+      "created_at": "2026-09-08T17:19:54Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 9,
+      "added_previous": 13,
+      "velocity": 9.0,
+      "acceleration": -4.0,
+      "p_added": 71.27,
+      "p_accel": 61.07,
+      "score": 66.17,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 71,
+      "repo_id": 71583602,
+      "full_name": "Developer-Y/cs-video-courses",
+      "url": "https://github.com/Developer-Y/cs-video-courses",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 85167,
+      "created_at": "2016-10-21T17:02:11Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 5,
+      "added_previous": 7,
+      "velocity": 5.0,
+      "acceleration": -2.0,
+      "p_added": 57.93,
+      "p_accel": 74.25,
+      "score": 66.09,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 72,
+      "repo_id": 546206616,
+      "full_name": "chroma-core/chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "description": "Search infrastructure for AI",
+      "stars": 29868,
+      "created_at": "2022-10-05T17:58:44Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 5,
+      "added_previous": 7,
+      "velocity": 5.0,
+      "acceleration": -2.0,
+      "p_added": 57.93,
+      "p_accel": 74.25,
+      "score": 66.09,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 73,
+      "repo_id": 1204828304,
+      "full_name": "nashsu/llm_wiki",
+      "url": "https://github.com/nashsu/llm_wiki",
+      "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
+      "stars": 22223,
+      "created_at": "2026-04-08T11:24:01Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "工具"
+      ],
+      "kinds": [
+        "replica"
+      ],
+      "added": 5,
+      "added_previous": 7,
+      "velocity": 5.0,
+      "acceleration": -2.0,
+      "p_added": 57.93,
+      "p_accel": 74.25,
+      "score": 66.09,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 74,
+      "repo_id": 1354117265,
+      "full_name": "BoardUI/boardui",
+      "url": "https://github.com/BoardUI/boardui",
+      "description": "React design system for agentic interfaces. Every free BoardUI component as source, with a working AI chat app on your own model key as the homepage.",
+      "stars": 1549,
+      "created_at": "2026-09-01T23:26:56Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "创作"
+      ],
+      "forms": [
+        "Agent",
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 5,
+      "added_previous": 7,
+      "velocity": 5.0,
+      "acceleration": -2.0,
+      "p_added": 57.93,
+      "p_accel": 74.25,
+      "score": 66.09,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 75,
+      "repo_id": 1358561036,
+      "full_name": "bangtutorial/bang-motion",
+      "url": "https://github.com/bangtutorial/bang-motion",
+      "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
+      "stars": 3731,
+      "created_at": "2026-09-05T21:07:55Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "办公",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 14,
+      "added_previous": 20,
+      "velocity": 14.0,
+      "acceleration": -6.0,
+      "p_added": 78.84,
+      "p_accel": 51.96,
+      "score": 65.4,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 76,
+      "repo_id": 1597789,
+      "full_name": "melonjs/melonJS",
+      "url": "https://github.com/melonjs/melonJS",
+      "description": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.",
+      "stars": 6556,
+      "created_at": "2011-04-11T07:03:14Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "建模"
+      ],
+      "forms": [
+        "Agent",
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 77,
+      "repo_id": 92983437,
+      "full_name": "jacobgil/pytorch-grad-cam",
+      "url": "https://github.com/jacobgil/pytorch-grad-cam",
+      "description": "Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transformers, Classification, Object detection, Segmentation, Image similarity and more.",
+      "stars": 13030,
+      "created_at": "2017-05-31T19:55:15Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 78,
+      "repo_id": 109484365,
+      "full_name": "fengdu78/Coursera-ML-AndrewNg-Notes",
+      "url": "https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes",
+      "description": "吴恩达老师的机器学习课程个人笔记",
+      "stars": 38195,
+      "created_at": "2017-11-04T10:04:08Z",
+      "pool": "regular",
+      "domains": [
+        "办公"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 79,
+      "repo_id": 656264456,
+      "full_name": "langchain4j/langchain4j",
+      "url": "https://github.com/langchain4j/langchain4j",
+      "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+      "stars": 13504,
+      "created_at": "2023-06-20T15:30:29Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 80,
+      "repo_id": 1296471449,
+      "full_name": "ShenSeanChen/waku-agent",
+      "url": "https://github.com/ShenSeanChen/waku-agent",
+      "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
+      "stars": 2436,
+      "created_at": "2026-07-10T12:20:50Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "Harness"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 81,
+      "repo_id": 1306443880,
+      "full_name": "pireel/pireel",
+      "url": "https://github.com/pireel/pireel",
+      "description": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
+      "stars": 1577,
+      "created_at": "2026-07-20T09:34:24Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 82,
+      "repo_id": 1313435339,
+      "full_name": "QwenAudio/qwen-audio-agent",
+      "url": "https://github.com/QwenAudio/qwen-audio-agent",
+      "description": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+      "stars": 3374,
+      "created_at": "2026-07-27T05:04:26Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "创作",
         "编程"
       ],
       "forms": [
@@ -2691,24 +2331,489 @@
       "kinds": [
         "tool"
       ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 83,
+      "repo_id": 1349898907,
+      "full_name": "cbrock84/headcount",
+      "url": "https://github.com/cbrock84/headcount",
+      "description": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT.",
+      "stars": 2628,
+      "created_at": "2026-08-28T18:03:04Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 84,
+      "repo_id": 1379605083,
+      "full_name": "Tencent-Hunyuan/Prism",
+      "url": "https://github.com/Tencent-Hunyuan/Prism",
+      "description": "We propose Prism, a dynamic sparse attention framework for natively training joint video-audio generation models at 2K.",
+      "stars": 1433,
+      "created_at": "2026-09-21T11:31:58Z",
+      "pool": "newcomer",
+      "domains": [
+        "创作",
+        "基础设施"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 1,
+      "velocity": 2.0,
+      "acceleration": 1.0,
+      "p_added": 35.22,
+      "p_accel": 95.26,
+      "score": 65.24,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 85,
+      "repo_id": 784181462,
+      "full_name": "ItzCrazyKns/Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "description": "Vane is an AI-powered answering engine.",
+      "stars": 38494,
+      "created_at": "2024-04-09T10:51:32Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 6,
+      "added_previous": 9,
+      "velocity": 6.0,
+      "acceleration": -3.0,
+      "p_added": 62.62,
+      "p_accel": 66.84,
+      "score": 64.73,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 86,
+      "repo_id": 689773665,
+      "full_name": "mozilla-ai/llamafile",
+      "url": "https://github.com/mozilla-ai/llamafile",
+      "description": "Distribute and run LLMs with a single file.",
+      "stars": 26869,
+      "created_at": "2023-09-10T21:12:32Z",
+      "pool": "regular",
+      "domains": [
+        "基础设施"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 9,
+      "added_previous": 14,
+      "velocity": 9.0,
+      "acceleration": -5.0,
+      "p_added": 71.27,
+      "p_accel": 56.13,
+      "score": 63.7,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 87,
+      "repo_id": 68619379,
+      "full_name": "bbfamily/abu",
+      "url": "https://github.com/bbfamily/abu",
+      "description": "阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构",
+      "stars": 19388,
+      "created_at": "2016-09-19T15:31:53Z",
+      "pool": "regular",
+      "domains": [],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
       "added": 3,
-      "added_previous": 3,
+      "added_previous": 4,
       "velocity": 3.0,
-      "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
+      "acceleration": -1.0,
+      "p_added": 44.34,
+      "p_accel": 82.39,
+      "score": 63.36,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 88,
+      "repo_id": 781261349,
+      "full_name": "microsoft/RD-Agent",
+      "url": "https://github.com/microsoft/RD-Agent",
+      "description": "Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report",
+      "stars": 15709,
+      "created_at": "2024-04-03T03:39:33Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "办公",
+        "研究"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 4,
+      "velocity": 3.0,
+      "acceleration": -1.0,
+      "p_added": 44.34,
+      "p_accel": 82.39,
+      "score": 63.36,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 89,
+      "repo_id": 1342886503,
+      "full_name": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "stars": 2980,
+      "created_at": "2026-08-22T14:28:41Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "研究",
+        "编程"
+      ],
+      "forms": [
+        "基础设施",
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 3,
+      "added_previous": 4,
+      "velocity": 3.0,
+      "acceleration": -1.0,
+      "p_added": 44.34,
+      "p_accel": 82.39,
+      "score": 63.36,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 90,
+      "repo_id": 1415214046,
+      "full_name": "zhuyansen/new-term-radar",
+      "url": "https://github.com/zhuyansen/new-term-radar",
+      "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
+      "stars": 2283,
+      "created_at": "2026-10-12T07:11:01Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "研究",
+        "编程"
+      ],
+      "forms": [
+        "Agent",
+        "Harness",
+        "基础设施",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 3,
+      "added_previous": 4,
+      "velocity": 3.0,
+      "acceleration": -1.0,
+      "p_added": 44.34,
+      "p_accel": 82.39,
+      "score": 63.36,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 91,
+      "repo_id": 1439161577,
+      "full_name": "simpsoka/zigzag",
+      "url": "https://github.com/simpsoka/zigzag",
+      "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
+      "stars": 1433,
+      "created_at": "2026-10-30T01:53:39Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "工具",
+        "模型"
+      ],
+      "kinds": [
+        "model"
+      ],
+      "added": 3,
+      "added_previous": 4,
+      "velocity": 3.0,
+      "acceleration": -1.0,
+      "p_added": 44.34,
+      "p_accel": 82.39,
+      "score": 63.36,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 92,
+      "repo_id": 198683574,
+      "full_name": "dolthub/dolt",
+      "url": "https://github.com/dolthub/dolt",
+      "description": "Dolt – Git for Data",
+      "stars": 25112,
+      "created_at": "2019-07-24T17:46:25Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent",
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 6,
+      "velocity": 4.0,
+      "acceleration": -2.0,
+      "p_added": 52.21,
+      "p_accel": 74.25,
+      "score": 63.23,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 93,
+      "repo_id": 1231148626,
+      "full_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": 24585,
+      "created_at": "2026-05-06T17:17:05Z",
+      "pool": "regular",
+      "domains": [
+        "基础设施"
+      ],
+      "forms": [
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 6,
+      "velocity": 4.0,
+      "acceleration": -2.0,
+      "p_added": 52.21,
+      "p_accel": 74.25,
+      "score": 63.23,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 94,
+      "repo_id": 1289958986,
+      "full_name": "Kuddev/pebrel",
+      "url": "https://github.com/Kuddev/pebrel",
+      "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
+      "stars": 4107,
+      "created_at": "2026-07-05T12:17:36Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "基础设施",
+        "编程"
+      ],
+      "forms": [
+        "基础设施",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 6,
+      "velocity": 4.0,
+      "acceleration": -2.0,
+      "p_added": 52.21,
+      "p_accel": 74.25,
+      "score": 63.23,
       "complete": true,
       "days_available": 2
     },
     {
       "rank": 95,
-      "repo_id": 205679232,
-      "full_name": "flipped-aurora/gin-vue-admin",
-      "url": "https://github.com/flipped-aurora/gin-vue-admin",
-      "description": "🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能。",
-      "stars": 25169,
-      "created_at": "2019-09-01T13:22:35Z",
+      "repo_id": 1444005452,
+      "full_name": "Sandflow-ai/sand3d",
+      "url": "https://github.com/Sandflow-ai/sand3d",
+      "description": "3D modeling in Python, built for LLMs.",
+      "stars": 2590,
+      "created_at": "2026-11-03T08:23:03Z",
+      "pool": "newcomer",
+      "domains": [
+        "建模"
+      ],
+      "forms": [],
+      "kinds": [
+        "tool"
+      ],
+      "added": 4,
+      "added_previous": 6,
+      "velocity": 4.0,
+      "acceleration": -2.0,
+      "p_added": 52.21,
+      "p_accel": 74.25,
+      "score": 63.23,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 96,
+      "repo_id": 837911756,
+      "full_name": "feder-cr/Jobs_Applier_AI_Agent",
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+      "stars": 32834,
+      "created_at": "2024-08-04T12:15:06Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 8,
+      "added_previous": 13,
+      "velocity": 8.0,
+      "acceleration": -5.0,
+      "p_added": 69.0,
+      "p_accel": 56.13,
+      "score": 62.56,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 97,
+      "repo_id": 1015815983,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "stars": 23930,
+      "created_at": "2025-07-08T04:51:15Z",
+      "pool": "regular",
+      "domains": [
+        "Agent"
+      ],
+      "forms": [
+        "Agent",
+        "工具"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 67,
+      "added_previous": 81,
+      "velocity": 67.0,
+      "acceleration": -14.0,
+      "p_added": 93.92,
+      "p_accel": 30.9,
+      "score": 62.41,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 98,
+      "repo_id": 137451403,
+      "full_name": "alibaba/nacos",
+      "url": "https://github.com/alibaba/nacos",
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
+      "stars": 33568,
+      "created_at": "2018-06-15T06:49:27Z",
+      "pool": "regular",
+      "domains": [
+        "Agent",
+        "基础设施"
+      ],
+      "forms": [
+        "Agent",
+        "基础设施"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "added": 2,
+      "added_previous": 2,
+      "velocity": 2.0,
+      "acceleration": 0.0,
+      "p_added": 35.22,
+      "p_accel": 89.6,
+      "score": 62.41,
+      "complete": true,
+      "days_available": 2
+    },
+    {
+      "rank": 99,
+      "repo_id": 991431142,
+      "full_name": "memvid/memvid",
+      "url": "https://github.com/memvid/memvid",
+      "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
+      "stars": 17460,
+      "created_at": "2025-05-27T16:01:08Z",
       "pool": "regular",
       "domains": [
         "Agent"
@@ -2717,146 +2822,42 @@
       "kinds": [
         "tool"
       ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
+      "added": 2,
+      "added_previous": 2,
+      "velocity": 2.0,
       "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
+      "p_added": 35.22,
+      "p_accel": 89.6,
+      "score": 62.41,
       "complete": true,
       "days_available": 2
     },
     {
-      "rank": 96,
-      "repo_id": 218952803,
-      "full_name": "doocs/md",
-      "url": "https://github.com/doocs/md",
-      "description": "✍ WeChat Markdown Editor | 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性",
-      "stars": 13599,
-      "created_at": "2019-11-01T09:14:36Z",
-      "pool": "regular",
-      "domains": [],
+      "rank": 100,
+      "repo_id": 1318893208,
+      "full_name": "memorax-ai/memorax-code",
+      "url": "https://github.com/memorax-ai/memorax-code",
+      "description": "A memory plugin for AI coding that turns engineering experience, repository knowledge, and your way of working into memory that remains useful in future tasks.",
+      "stars": 2307,
+      "created_at": "2026-08-01T02:13:37Z",
+      "pool": "newcomer",
+      "domains": [
+        "Agent",
+        "编程"
+      ],
       "forms": [
         "工具"
       ],
       "kinds": [
         "tool"
       ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
+      "added": 2,
+      "added_previous": 2,
+      "velocity": 2.0,
       "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 97,
-      "repo_id": 627727693,
-      "full_name": "axolotl-ai-cloud/axolotl",
-      "url": "https://github.com/axolotl-ai-cloud/axolotl",
-      "description": "Go ahead and axolotl questions",
-      "stars": 12787,
-      "created_at": "2023-04-14T04:25:47Z",
-      "pool": "regular",
-      "domains": [
-        "基础设施"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
-      "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 98,
-      "repo_id": 653589102,
-      "full_name": "567-labs/instructor",
-      "url": "https://github.com/567-labs/instructor",
-      "description": "structured outputs for llms ",
-      "stars": 14184,
-      "created_at": "2023-06-14T10:42:23Z",
-      "pool": "regular",
-      "domains": [],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
-      "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 99,
-      "repo_id": 839428333,
-      "full_name": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "stars": 13987,
-      "created_at": "2024-08-07T15:32:09Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "创作"
-      ],
-      "forms": [
-        "模型"
-      ],
-      "kinds": [
-        "model"
-      ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
-      "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
-      "complete": true,
-      "days_available": 2
-    },
-    {
-      "rank": 100,
-      "repo_id": 942756187,
-      "full_name": "ConardLi/easy-dataset",
-      "url": "https://github.com/ConardLi/easy-dataset",
-      "description": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
-      "stars": 15177,
-      "created_at": "2025-03-04T16:14:14Z",
-      "pool": "regular",
-      "domains": [
-        "Agent",
-        "基础设施",
-        "研究"
-      ],
-      "forms": [],
-      "kinds": [
-        "tool"
-      ],
-      "added": 3,
-      "added_previous": 3,
-      "velocity": 3.0,
-      "acceleration": 0.0,
-      "p_added": 35.25,
-      "p_accel": 90.4,
-      "score": 62.83,
+      "p_added": 35.22,
+      "p_accel": 89.6,
+      "score": 62.41,
       "complete": true,
       "days_available": 2
     }
